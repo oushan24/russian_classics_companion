@@ -1,5 +1,6 @@
 .venv/
 __pycache__/
-data/ # if your corpus is big don't push 2 GB to GitHub
+# corpus files are big: do not push them to GitHub
+data/
 *.gguf
 .DS_Store
